@@ -1,0 +1,8 @@
+services:
+  springbootapp:
+    build:
+      context: . 
+      dockerfile:  Dockerfile
+    image: bibekthapahere/myapp:latest
+    ports:
+      - "8080:8080"

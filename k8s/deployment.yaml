@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  creationTimestamp: null
+  labels:
+    app: tradeapp-deployment
+  name: tradeapp-deployment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: tradeapp-deployment
+  strategy: {}
+  template:
+    metadata:
+      creationTimestamp: null
+      labels:
+        app: tradeapp-deployment
+    spec:
+      containers:
+      - image: bibekthapahere/myapp:latest
+        name: tradeapp-deployment
+        imagePullPolicy: Always
+        resources: {}
+status: {}
