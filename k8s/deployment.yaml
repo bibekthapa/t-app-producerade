@@ -18,7 +18,7 @@ spec:
         app: tradeapp-deployment
     spec:
       containers:
-      - image: bibekthapahere/myapp:latest
+      - image: bibekthapahere/producer:1.0
         name: tradeapp-deployment
         imagePullPolicy: Always
         resources: {}

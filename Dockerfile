@@ -1,5 +1,5 @@
 FROM eclipse-temurin:21-jdk-alpine
 WORKDIR /app
-COPY target/trade*.jar myapp.jar
+COPY target/trade*.jar producer.jar
 EXPOSE 8080
-ENTRYPOINT ["java" , "-jar" , "myapp.jar"]
+ENTRYPOINT ["java" , "-jar" , "producer.jar"]

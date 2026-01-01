@@ -6,7 +6,7 @@ metadata:
     app: trade-service
   name: trade-service
 spec:
-  kub:
+  ports:
   - name: trade-port
     port: 30080
     protocol: TCP
